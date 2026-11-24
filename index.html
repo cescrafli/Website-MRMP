@@ -561,6 +561,28 @@
                 
                 <div class="glassmorphism-card rounded-xl overflow-hidden group border border-slate-700 hover:border-cyan-400/50 transition-all duration-300 flex flex-col">
                     <div class="relative overflow-hidden h-48">
+                        <img src="Images/ai-security-audit-template.svg" alt="AI Security Audit Template" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
+                         <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
+                    </div>
+                    <div class="p-6 flex flex-col flex-grow">
+                        <h3 class="text-xl font-bold text-white group-hover:text-cyan-400 transition-colors">AI Security Audit Template</h3>
+                        <p class="text-xs text-slate-500 mb-3">AI Agent Security Skill</p>
+                        <div>
+                            <p class="text-slate-400 text-sm mb-1 line-clamp-3 transition-all duration-300" id="desc-ai-security-audit">
+                                An AI agent skill template that automates defensive source code security audits and server resilience reviews so you don't have to inspect every route and database query by hand. Built for modern AI coding agents (Antigravity, Claude Code, Cursor, and Codex), it maps application entry points, detects OWASP Top 10 vulnerabilities and server bottlenecks (missing rate limits, unbounded queries, injection flaws, insecure headers), and generates structured audit reports with line level references and production ready security patches.
+                            </p>
+                            <button onclick="const p = document.getElementById('desc-ai-security-audit'); p.classList.toggle('line-clamp-3'); this.innerText = p.classList.contains('line-clamp-3') ? 'See more' : 'See less';" class="text-cyan-500 hover:text-cyan-400 text-xs font-semibold focus:outline-none mb-4 transition-colors">See more</button>
+                        </div>
+                        <div class="mt-auto">
+                            <a href="https://github.com/cescrafli/ai-security-audit-template" target="_blank" rel="noopener noreferrer" class="inline-flex items-center text-cyan-400 text-sm font-semibold hover:text-cyan-300 group/link">
+                                View Repository <i data-lucide="arrow-right" class="w-4 h-4 ml-1 transform group-hover/link:translate-x-1 transition-transform"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="glassmorphism-card rounded-xl overflow-hidden group border border-slate-700 hover:border-cyan-400/50 transition-all duration-300 flex flex-col">
+                    <div class="relative overflow-hidden h-48">
                         <img src="Images/celyn-ai.png" alt="Celyn AI Companion" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                          <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
                     </div>
@@ -669,7 +691,7 @@
                     </div>
                 </div>
 
-                <div class="glassmorphism-card rounded-xl overflow-hidden group border border-slate-700 hover:border-cyan-400/50 transition-all duration-300 flex flex-col">
+                <div class="glassmorphism-card rounded-xl overflow-hidden group border border-slate-700 hover:border-cyan-400/50 transition-all duration-300 flex flex-col hidden extra-project">
                     <div class="relative overflow-hidden h-48">
                          <img src="Images/warehouseku.png" alt="WAREHOUSEKU.ID" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500">
                         <div class="absolute inset-0 bg-gradient-to-t from-slate-900 to-transparent opacity-60"></div>
