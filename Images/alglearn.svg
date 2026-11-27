@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b1120" />
+      <stop offset="52%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#131f38" />
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="25%" cy="50%" r="36%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.28" />
+      <stop offset="55%" stop-color="#f59e0b" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="cyanGlow" cx="76%" cy="46%" r="40%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16" />
+      <stop offset="60%" stop-color="#4f46e5" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+    </radialGradient>
+    <pattern id="gridPattern" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#334155" stroke-width="0.8" stroke-opacity="0.25" />
+    </pattern>
+
+    <!-- Authentic 3D Soft-Clay Lio Mascot Gradients from ALGLEARN -->
+    <radialGradient id="mane3d" cx="36%" cy="26%" r="72%">
+      <stop offset="0%" stop-color="#FEF08A" />
+      <stop offset="32%" stop-color="#FBBF24" />
+      <stop offset="72%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#C2410C" />
+    </radialGradient>
+    <linearGradient id="maneRim" x1="0" y1="0" x2="0.3" y2="1">
+      <stop offset="0%" stop-color="#D97706" />
+      <stop offset="100%" stop-color="#9A3412" />
+    </linearGradient>
+    <radialGradient id="fur3d" cx="36%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#FFFDF2" />
+      <stop offset="28%" stop-color="#FEF08A" />
+      <stop offset="72%" stop-color="#FCD34D" />
+      <stop offset="100%" stop-color="#EA580C" />
+    </radialGradient>
+    <linearGradient id="earCup" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EA580C" />
+      <stop offset="55%" stop-color="#FB923C" />
+      <stop offset="100%" stop-color="#FED7AA" />
+    </linearGradient>
+    <radialGradient id="cream3d" cx="42%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="65%" stop-color="#FFFBEB" />
+      <stop offset="100%" stop-color="#FDE68A" />
+    </radialGradient>
+    <radialGradient id="blush" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FB7185" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="#FB7185" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="nose3d" cx="38%" cy="28%" r="70%">
+      <stop offset="0%" stop-color="#C2410C" />
+      <stop offset="55%" stop-color="#7C2D12" />
+      <stop offset="100%" stop-color="#431407" />
+    </radialGradient>
+    <linearGradient id="iris3d" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0F172A" />
+      <stop offset="72%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#475569" />
+    </linearGradient>
+    <linearGradient id="engIndigo" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#818CF8" />
+      <stop offset="52%" stop-color="#4F46E5" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="goldAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FBBF24" />
+      <stop offset="100%" stop-color="#F59E0B" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="800" height="450" fill="url(#bgGrad)" />
+  <rect width="800" height="450" fill="url(#gridPattern)" />
+  <rect width="800" height="450" fill="url(#amberGlow)" />
+  <rect width="800" height="450" fill="url(#cyanGlow)" />
+
+  <!-- Subtle Winding Roadmap Arc Accent -->
+  <path d="M 60 390 C 190 360, 260 410, 420 375 C 570 342, 650 385, 760 348" fill="none" stroke="#38bdf8" stroke-width="2" stroke-dasharray="6 8" opacity="0.22" />
+  <circle cx="420" cy="375" r="5" fill="#22d3ee" opacity="0.45" />
+  <circle cx="580" cy="364" r="4" fill="#fbbf24" opacity="0.45" />
+  <circle cx="710" cy="360" r="4" fill="#34d399" opacity="0.45" />
+
+  <!-- Mascot Pedestal Halo -->
+  <circle cx="204" cy="222" r="114" fill="#1e293b" fill-opacity="0.55" stroke="#f59e0b" stroke-opacity="0.32" stroke-width="1.8" />
+  <circle cx="204" cy="222" r="98" fill="#0f172a" fill-opacity="0.5" stroke="#22d3ee" stroke-opacity="0.2" stroke-width="1.2" stroke-dasharray="5 6" />
+
+  <!-- Authentic 3D Soft-Clay Lio Mascot (Engineer Edition) -->
+  <g transform="translate(95, 110) scale(1.65)">
+    <!-- Back Mane Cushion -->
+    <path d="M66 15 C77 12, 88 16, 94 24 C105 24, 114 31, 116 42 C125 48, 128 60, 123 71 C127 82, 122 95, 112 101 C108 112, 97 119, 86 118 C79 124, 72 125, 66 122 C60 125, 53 124, 46 118 C35 119, 24 112, 20 101 C10 95, 5 82, 9 71 C4 60, 7 48, 16 42 C18 31, 27 24, 38 24 C44 16, 55 12, 66 15 Z" fill="url(#maneRim)" opacity="0.55" />
+    <path d="M66 11 C77 8, 88 13, 94 21 C105 21, 114 28, 116 39 C125 45, 128 57, 123 68 C127 79, 122 92, 112 98 C108 109, 97 116, 86 115 C79 121, 72 122, 66 119 C60 122, 53 121, 46 115 C35 116, 24 109, 20 98 C10 92, 5 79, 9 68 C4 57, 7 45, 16 39 C18 28, 27 21, 38 21 C44 13, 55 8, 66 11 Z" fill="url(#mane3d)" />
+    <path d="M42 25 C50 16, 68 14, 82 20 C72 19, 54 22, 42 29 Z" fill="#FFFBEB" opacity="0.55" />
+
+    <!-- Articulated Ears -->
+    <circle cx="34" cy="39" r="12.5" fill="#D97706" opacity="0.35" />
+    <circle cx="34" cy="38" r="12" fill="url(#fur3d)" />
+    <ellipse cx="35" cy="39.5" rx="6.4" ry="6.8" fill="url(#earCup)" />
+    <circle cx="31" cy="32" r="2.2" fill="#FFFFFF" opacity="0.55" />
+
+    <circle cx="98" cy="39" r="12.5" fill="#D97706" opacity="0.35" />
+    <circle cx="98" cy="38" r="12" fill="url(#fur3d)" />
+    <ellipse cx="97" cy="39.5" rx="6.4" ry="6.8" fill="url(#earCup)" />
+    <circle cx="95" cy="32" r="2.2" fill="#FFFFFF" opacity="0.55" />
+
+    <!-- Sculpted Chubby 3D Head -->
+    <ellipse cx="66" cy="99" rx="28" ry="8" fill="#9A3412" opacity="0.28" />
+    <path d="M66 34 C87 34, 101 47, 102 66 C103 86, 89 101, 66 101 C43 101, 29 86, 30 66 C31 47, 45 34, 66 34 Z" fill="url(#fur3d)" />
+    <ellipse cx="56" cy="44" rx="15" ry="5.5" transform="rotate(-12 56 44)" fill="#FFFFFF" opacity="0.45" />
+
+    <!-- Forehead Curl -->
+    <path d="M57 36 C60 26, 73 26, 76 36 C72 39, 68 42, 65 44 C63 40, 60 38, 57 36 Z" fill="url(#mane3d)" />
+    <path d="M61 32 C64 29, 69 29, 71 32" stroke="#FEF9C3" stroke-width="2" stroke-linecap="round" opacity="0.7" fill="none" />
+
+    <!-- Rosy Cheeks -->
+    <ellipse cx="43" cy="76" rx="9.5" ry="6.2" fill="url(#blush)" />
+    <ellipse cx="89" cy="76" rx="9.5" ry="6.2" fill="url(#blush)" />
+
+    <!-- Expressive Glossy Eyes -->
+    <ellipse cx="51.5" cy="64" rx="8.2" ry="8.8" fill="#D97706" opacity="0.22" />
+    <ellipse cx="51.5" cy="63.5" rx="7.6" ry="8.2" fill="#FFFFFF" />
+    <ellipse cx="80.5" cy="64" rx="8.2" ry="8.8" fill="#D97706" opacity="0.22" />
+    <ellipse cx="80.5" cy="63.5" rx="7.6" ry="8.2" fill="#FFFFFF" />
+
+    <ellipse cx="53.2" cy="63.8" rx="5.1" ry="5.6" fill="url(#iris3d)" />
+    <circle cx="55" cy="61.4" r="2.1" fill="#FFFFFF" />
+    <circle cx="51" cy="66.1" r="1.05" fill="#FFFFFF" opacity="0.85" />
+
+    <ellipse cx="81.2" cy="63.8" rx="5.1" ry="5.6" fill="url(#iris3d)" />
+    <circle cx="83" cy="61.4" r="2.1" fill="#FFFFFF" />
+    <circle cx="79" cy="66.1" r="1.05" fill="#FFFFFF" opacity="0.85" />
+
+    <!-- Friendly Eyebrows -->
+    <g stroke="#B45309" stroke-width="3" stroke-linecap="round" fill="none">
+      <path d="M44.5 51 Q51.5 47 58 50" />
+      <path d="M74 50 Q80.5 47 87.5 51" />
+    </g>
+
+    <!-- 3D Muzzle, Glossy Nose & Happy Smile -->
+    <ellipse cx="66" cy="84.5" rx="16.5" ry="11" fill="#D97706" opacity="0.22" />
+    <path d="M49 80 C49 71.5, 57.5 68.5, 66 71 C74.5 68.5, 83 71.5, 83 80 C83 89.5, 75.5 94.5, 66 93.2 C56.5 94.5, 49 89.5, 49 80 Z" fill="url(#cream3d)" />
+    <path d="M66 78.5 L66 81.2" stroke="#7C2D12" stroke-width="2.3" stroke-linecap="round" />
+    <path d="M56 81 Q66 94 76 81 Z" fill="#7C2D12" />
+    <ellipse cx="66" cy="87.4" rx="5.4" ry="2.8" fill="#FB7185" />
+
+    <path d="M59.8 73 C59.8 70.2, 72.2 70.2, 72.2 73 C72.2 76.2, 68.4 79.8, 66 79.8 C63.6 79.8, 59.8 76.2, 59.8 73 Z" fill="url(#nose3d)" />
+    <ellipse cx="63.8" cy="72.6" rx="2.5" ry="1.1" fill="#FFEDD5" opacity="0.72" />
+
+    <!-- Engineer Headphones with Cyan LEDs -->
+    <path d="M29 47 C31 12, 101 12, 103 47" stroke="#312E81" stroke-width="7" stroke-linecap="round" fill="none" />
+    <path d="M30 46 C32 13.5, 100 13.5, 102 46" stroke="url(#engIndigo)" stroke-width="5" stroke-linecap="round" fill="none" />
+    <path d="M45 22 C58 16, 74 16, 87 22" stroke="#C7D2FE" stroke-width="2.2" stroke-linecap="round" fill="none" opacity="0.75" />
+    <rect x="21.5" y="34" width="13" height="24" rx="6.5" fill="url(#engIndigo)" />
+    <rect x="24.5" y="38" width="4.5" height="16" rx="2.2" fill="#22D3EE" />
+    <rect x="97.5" y="34" width="13" height="24" rx="6.5" fill="url(#engIndigo)" />
+    <rect x="103" y="38" width="4.5" height="16" rx="2.2" fill="#22D3EE" />
+    <path d="M103 56 C102 77, 91 85, 78.5 85" stroke="#1E1B4B" stroke-width="3" stroke-linecap="round" fill="none" />
+    <ellipse cx="77" cy="85" rx="4" ry="2.8" fill="#22D3EE" />
+
+    <!-- Sparkles -->
+    <path d="M12 22 L14.5 14 L17 22 L25 24.5 L17 27 L14.5 35 L12 27 L4 24.5 Z" fill="#FBBF24" />
+    <path d="M114 20 L116 13 L118 20 L125 22 L118 24 L116 31 L114 24 L107 22 Z" fill="#38BDF8" />
+  </g>
+
+  <!-- Right Side Content -->
+  <g transform="translate(348, 0)">
+    <!-- Top Badge -->
+    <rect x="0" y="96" width="234" height="30" rx="15" fill="#f59e0b" fill-opacity="0.14" stroke="#f59e0b" stroke-opacity="0.45" stroke-width="1.2" />
+    <circle cx="18" cy="111" r="4.5" fill="#fbbf24" />
+    <text x="31" y="116" fill="#fde68a" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700" letter-spacing="1">
+      12 LANGUAGES · 4 LIVE LABS
+    </text>
+
+    <!-- Brand Title -->
+    <text x="0" y="186" fill="#f8fafc" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="56" font-weight="900" letter-spacing="2">
+      ALG<tspan fill="url(#goldAccent)">LEARN</tspan>
+    </text>
+
+    <!-- Subtitle -->
+    <text x="2" y="220" fill="#cbd5e1" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="18.5" font-weight="500">
+      Interactive Algorithm &amp; System Design Lab
+    </text>
+
+    <!-- Accent Divider -->
+    <rect x="2" y="238" width="92" height="3.5" rx="1.75" fill="url(#goldAccent)" />
+
+    <!-- 4 Interactive Lab Pills (2x2 Grid) -->
+    <g font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">
+      <!-- Pathfinding -->
+      <rect x="0" y="264" width="174" height="38" rx="12" fill="#064e3b" fill-opacity="0.55" stroke="#34d399" stroke-opacity="0.48" stroke-width="1.2" />
+      <circle cx="20" cy="283" r="5" fill="#34d399" />
+      <text x="34" y="288" fill="#a7f3d0">Pathfinding Lab</text>
+
+      <!-- Sorting Duel -->
+      <rect x="188" y="264" width="184" height="38" rx="12" fill="#0c4a6e" fill-opacity="0.55" stroke="#38bdf8" stroke-opacity="0.48" stroke-width="1.2" />
+      <circle cx="208" cy="283" r="5" fill="#38bdf8" />
+      <text x="222" y="288" fill="#bae6fd">Sorting Duel Arena</text>
+
+      <!-- Traffic Resilience -->
+      <rect x="0" y="314" width="174" height="38" rx="12" fill="#78350f" fill-opacity="0.45" stroke="#fbbf24" stroke-opacity="0.48" stroke-width="1.2" />
+      <circle cx="20" cy="333" r="5" fill="#fbbf24" />
+      <text x="34" y="338" fill="#fde68a">Traffic Resilience</text>
+
+      <!-- LRU Cache & DB Index -->
+      <rect x="188" y="314" width="184" height="38" rx="12" fill="#312e81" fill-opacity="0.55" stroke="#818cf8" stroke-opacity="0.48" stroke-width="1.2" />
+      <circle cx="208" cy="333" r="5" fill="#818cf8" />
+      <text x="222" y="338" fill="#c7d2fe">LRU &amp; DB Indexing</text>
+    </g>
+  </g>
+</svg>
